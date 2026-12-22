@@ -1,0 +1,9 @@
+Sounds/Weapons/HRK_Interact_TrenchGun.ogg raw
+Sounds/Weapons/HRK_Reload_TrenchGun/HRK_Reload_TrenchGun_a.ogg raw
+Sounds/Weapons/HRK_Reload_TrenchGun/HRK_Reload_TrenchGun_b.ogg raw
+Sounds/Weapons/HRK_Reload_TrenchGun/HRK_Reload_TrenchGun_c.ogg raw
+Sounds/Weapons/HRK_Shot_TrenchGun.ogg raw
+Textures/Things/Item/Equipment/WeaponRanged/HRK_TrenchGunA.png.dds.split image:Default
+Textures/Things/Item/Equipment/WeaponRanged/HRK_TrenchGunB.png.dds.split image:Default
+Textures/UI/Weapons/HRK_TrenchGunA.png.dds.split image:Default
+Textures/UI/Weapons/HRK_TrenchGunB.png.dds.split image:Default
